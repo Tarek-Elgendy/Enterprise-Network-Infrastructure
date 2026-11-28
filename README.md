@@ -160,6 +160,7 @@ Testing included:
 * Syslog
 * NAT and PAT
 * Quality of Service (QoS)
+* Network Traffic Analysis (NTA)
 
 14. Project Status
 
