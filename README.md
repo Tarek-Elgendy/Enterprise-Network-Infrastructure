@@ -5,6 +5,9 @@ Emy Cosmetics – Enterprise Network Infrastructure
 This project presents the design and implementation of a secure enterprise network infrastructure for Emy Cosmetics, developed and simulated using Cisco Packet Tracer.
 
 The project aims to provide reliable network connectivity, department segmentation, centralized network management, secure communication, and controlled access between different network segments.
+### Network Topology Diagram
+
+![Emy Cosmetics Network Topology](screenshots/network-topology.png)
 
 2. Network Architecture
 
