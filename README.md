@@ -100,13 +100,19 @@ Status: Implemented and Tested
 
 10. Network Monitoring and Logging
 
-Centralized Syslog Server:
+Centralized Syslog Server
 
-192.168.30.10
+Server IP Address: 192.168.30.10
 
-Network devices were configured to send logging messages to the centralized server. Log delivery was tested successfully.
+Network devices were configured to send logging messages to the centralized Syslog Server. Log delivery was tested successfully.
 
-Status: Implemented and Tested
+Network Traffic Analysis (NTA):
+
+Network Traffic Analysis (NTA) was implemented on the centralized logging server to monitor and analyze network traffic activity.
+
+This provides better network visibility and supports traffic monitoring, analysis, and troubleshooting.
+
+Status: Tested Successfully.
 
 11. Quality of Service (QoS)
 
